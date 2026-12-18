@@ -1,5 +1,7 @@
 # Asfina Magi — Personal Portfolio
 
+🔗 **Live Demo:** [portfolio-three-ruddy-7v2d4hnf1v.vercel.app](https://portfolio-three-ruddy-7v2d4hnf1v.vercel.app)
+
 A modern, responsive, single-page personal portfolio built with **React.js (Vite)**, **plain CSS**, **Framer Motion**, and **React Icons**.
 
 ## Features
