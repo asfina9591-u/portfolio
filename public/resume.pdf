@@ -1,0 +1,341 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6210 >>
+stream
+BT
+/F2 20 Tf
+0.04 0.08 0.18 rg
+1 0 0 1 48 792.0 Tm
+(ASFINA MAGI) Tj
+ET
+BT
+/F2 10 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 776.0 Tm
+(B.Tech CSE \(AI/ML\) Student  |  Full-Stack Developer  |  ML Engineer) Tj
+ET
+BT
+/F1 8.5 Tf
+0.28 0.33 0.42 rg
+1 0 0 1 48 763.0 Tm
+(Bengaluru, Karnataka  |  asfina9591@gmail.com  |  github.com/asfina9591-u  |  linkedin.com/in/asfina-m8575a9330) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 743.0 Tm
+(PROFESSIONAL SUMMARY) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 736.0 m 547 736.0 l S
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 724.0 Tm
+(B.Tech Computer Science and Engineering student with an AI & ML focus. Hands-on experience in) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 712.5 Tm
+(machine learning, data analytics, and full-stack development through internships, virtual) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 701.0 Tm
+(programmes, and projects. Skilled in Python, Java, SQL, React, Node.js, and MongoDB.) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 683.5 Tm
+(TECHNICAL SKILLS) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 676.5 m 547 676.5 l S
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 664.5 Tm
+(Programming: Python, Java, C, C++, SQL) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 653.0 Tm
+(Web: HTML/CSS, React, Node.js, Express.js) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 641.5 Tm
+(AI & Data: Machine Learning, Generative AI, LangGraph, RAG, Power BI, MATLAB) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 630.0 Tm
+(Tools & Platforms: FastAPI, MongoDB, GitHub, Streamlit, Oracle Cloud) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 612.5 Tm
+(EXPERIENCE) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 605.5 m 547 605.5 l S
+BT
+/F2 9.2 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 593.5 Tm
+(ML Engineering Intern  FlyRank AI \(Remote\) | Jul - Aug 2026) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 582.5 Tm
+(- Delivered approved capstone on Google Search ranking & discoverability; earned ML track) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 571.5 Tm
+(certificate. Framed search-ranking as an ML task, built baseline score, and audited validation) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 560.5 Tm
+(claims.) Tj
+ET
+BT
+/F2 9.2 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 549.5 Tm
+(Full Stack Development Intern  Nayoda \(Remote\) | Jun - Jul 2026) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 538.5 Tm
+(- Built SkillSphere, a MERN freelance marketplace with JWT role-based access and REST APIs.) Tj
+ET
+BT
+/F2 9.2 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 527.5 Tm
+(Data Analytics with AI Intern  AICTE / IBM SkillsBuild / BharatCares | 2026) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 516.5 Tm
+(- Cleaned, analyzed, and visualized datasets for AI-driven insights.) Tj
+ET
+BT
+/F2 9.2 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 505.5 Tm
+(AI for Sustainability Intern  AICTE / IBM \(1M1B\) | Dec 2025 - Jan 2026) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 494.5 Tm
+(- Built AI solutions for climate action, clean energy, and waste reduction using LLMs, IBM) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 483.5 Tm
+(Granite, and RAG.) Tj
+ET
+BT
+/F2 9.2 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 472.5 Tm
+(Job Simulations  TATA GenAI Data Analytics \(Dec 2025-Jan 2026\) & JPMorgan Chase SWE \(Nov 2025\)) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 461.5 Tm
+(- TATA: EDA, delinquency risk profiling, AI-driven collections strategy. JPMorgan: REST API) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 54 450.5 Tm
+(controller with Kafka and H2.) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 433.5 Tm
+(PROJECTS) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 426.5 m 547 426.5 l S
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 414.5 Tm
+(- Agentic AI Enterprise Automation & Decision Support \(Python, FastAPI, React, LangGraph, RAG\):) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 403.5 Tm
+(Integrates HR, Sales, and Inventory modules with inventory analytics, low-stock detection, and) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 392.5 Tm
+(replenishment recommendations.) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 381.5 Tm
+(- AI-Powered Predictive Maintenance for Factories \(Python, Scikit-learn, Random Forest, Streamlit,) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 370.5 Tm
+(Plotly\): Classifies machine health \(Healthy/Warning/Failure\) from sensor data with RUL estimation) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 359.5 Tm
+(and interactive dashboard.) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 348.5 Tm
+(- SkillSphere - Hyperlocal Freelance Ecosystem \(MERN, Socket.IO, JWT, MongoDB\): Gig discovery,) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 337.5 Tm
+(proposals, bidding, milestone tracking, Client/Freelancer/Admin roles, real-time chat, and admin) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 326.5 Tm
+(dashboard.) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 309.5 Tm
+(EDUCATION) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 302.5 m 547 302.5 l S
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 290.5 Tm
+(B.Tech CSE \(AI/ML\), Alliance University, Bengaluru | Sep 2024 - Apr 2028 | CGPA: 8.01 / 10) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 279.0 Tm
+(Pre-University \(Science\), Vidyodaya PU College, Udupi | Mar 2024 | 94.8%) Tj
+ET
+BT
+/F1 9 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 267.5 Tm
+(SSLC, Valakadu, Udupi | Apr 2022 | 96%) Tj
+ET
+BT
+/F2 10.5 Tf
+0.01 0.52 0.78 rg
+1 0 0 1 48 250.0 Tm
+(CERTIFICATIONS & ACHIEVEMENTS) Tj
+ET
+0.82 0.85 0.90 RG
+0.7 w
+48 243.0 m 547 243.0 l S
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 231.0 Tm
+(Certifications: Oracle \(OCI Generative AI, OCI AI Foundation Associate, OCI Data Science) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 220.0 Tm
+(Professional, Java Certified Foundation Associate\) | IBM \(AI Fundamentals\) | NPTEL \(Intro to) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 209.0 Tm
+(Database Systems, Discrete Mathematics, DSA Design - all Elite\).) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 198.0 Tm
+(Achievements: AtomQuest 2026 \(Atomberg Technologies\) predictive-maintenance dashboard for smart) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 187.0 Tm
+(water purifiers; 3-Star HackerRank in C and C++; Smart India Hackathon & Alliance University) Tj
+ET
+BT
+/F1 8.8 Tf
+0.1 0.14 0.22 rg
+1 0 0 1 48 176.0 Tm
+(internal hackathon.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000006513 00000 n 
+0000006583 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6658
+%%EOF
